@@ -4,3 +4,9 @@ git init tell git which repo to track
 ```
 git init
 ```
+
+```
+git status 
+````
+```
+```
